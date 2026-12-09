@@ -173,6 +173,25 @@ document.addEventListener("DOMContentLoaded", () => {
         update();
     });
 
+    // A link to a folded section opens it: the version pill (#new) unfolds
+    // What's new, and a link to one version (#version-6-1-5) the list it is
+    // in. Opened before the jump, so the page scrolls to the open section.
+    const unfold = (hash) => {
+        if (!hash || hash.length < 2) return null;
+        const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+        if (!target) return null;
+        const folded = target.closest("details") || target.querySelector("details.all-new");
+        if (folded && !folded.closest(".lang-menu")) folded.open = true;
+        return target;
+    };
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", () => unfold(a.getAttribute("href")));
+    });
+    window.addEventListener("hashchange", () => unfold(location.hash));
+    // A page opened at #new: the browser jumped before the section opened.
+    const opened = unfold(location.hash);
+    if (opened) opened.scrollIntoView();
+
     document.querySelectorAll("[data-year]").forEach((node) => {
         node.textContent = String(new Date().getFullYear());
     });
