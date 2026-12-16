@@ -34,7 +34,7 @@
     <main id="main" class="legal">
         <div class="wrap">
             <h1>Darts Checkout Pro privacy policy</h1>
-            <p class="updated">Last updated: November 20, 2026</p>
+            <p class="updated">Last updated: December 16, 2026</p>
 
             <div class="summary">
                 <p><strong>In short</strong></p>
@@ -42,14 +42,14 @@
                     <li>Your matches, scores and settings stay on your device.</li>
                     <li>Your custom checkout routes and badges sync through your own iCloud account. I can't see them.</li>
                     <li>Once a day the iPhone and iPad app tells my server it was opened, with no identifier, so I know how many devices use it. It also asks whether a newer version is out.</li>
-                    <li>Feedback you send from the app reaches me through iCloud, and holds only what you write.</li>
-                    <li>There are no ads, no tracking and no third-party analytics. The Apple Watch app sends nothing at all.</li>
+                    <li>Feedback you choose to send reaches me through iCloud, or by email if you choose. It holds what you write, the reason you pick, and the app version, iOS version and device model.</li>
+                    <li>There are no ads, no tracking and no third-party analytics. The Apple Watch app talks only to your iPhone and to Apple's iCloud, never to my server.</li>
                     <li>There are no accounts, and I never sell your data.</li>
                 </ul>
             </div>
 
             <h2>Who is responsible</h2>
-            <p>Darts Checkout Pro ("the app", including its Apple Watch app) is made by Vinklair Apps, an independent developer ("I", "me"). For any privacy question, write to <a href="mailto:vinklair.apps@gmail.com">vinklair.apps@gmail.com</a>.</p>
+            <p>Darts Checkout Pro ("the app", including its Apple Watch app) is made by Vinklair Apps, an independent developer ("I", "me"), based in Hungary. My trader details are shown on the app's App Store page. For any privacy question, write to <a href="mailto:vinklair.apps@gmail.com">vinklair.apps@gmail.com</a>.</p>
 
             <h2>Data that stays on your device</h2>
             <p>The app stores these on your device only. None of it is sent to me or to anyone else:</p>
@@ -68,7 +68,7 @@
             <p>Since version 6.1 the app contains no third-party analytics, crash reporting or advertising software. The iPhone and iPad app talks to my own small server at api.vinklairapps.com for two things only:</p>
             <ul>
                 <li><strong>The daily count.</strong> The first time you open the app on a day (in UTC), it sends one request that says only "Darts Checkout Pro was opened". It carries no identifier, no cookie and nothing about you, your device or how you use the app. The server adds one to that day's number and keeps nothing else, so I see how many devices used the app each day, never which ones. On your device the app remembers only the day of the last count.</li>
-                <li><strong>The update check.</strong> When you open the app, at most every few hours, it asks the server which version is the newest. The app compares it with its own version on your device, and the request counts nothing. If a newer version is out, the app tells you. If your version is too old to keep working properly, it asks you to update before you go on.</li>
+                <li><strong>The update check.</strong> When you open the app, and again when you come back to it about six hours later (sooner if a check didn't get through, and every minute or so while an update is required), it asks the server which version is the newest. The app compares it with its own version on your device, and the request counts nothing. If a newer version is out, the app tells you. If your version is too old to keep working properly, it asks you to update before you go on.</li>
             </ul>
             <p>Neither request includes your name, your email address, the player names you type or the darts you enter. The server runs on Cloudflare, which processes your IP address to deliver the request, as for any website you visit, and which I use as my processor. The server doesn't store your IP address or any request header, and its logs are turned off. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
@@ -76,7 +76,12 @@
             <p>Version 6.0 of the iPhone and iPad app asked whether it may send usage statistics and crash reports through Google Firebase, and sent them only with your yes: Firebase Analytics recorded the screens and features used and any tip you left, with an app instance identifier, device details and approximate location from the IP address, and Firebase Crashlytics sent crash reports. Firebase Remote Config downloaded settings for the app whatever your answer. Version 6.1 removed Firebase completely, so updating stops all of it. What version 6.0 sent stays with Google, which processed it on my behalf, until it expires or I delete it. Write to me if you want it deleted sooner. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
             <h2>Feedback you send</h2>
-            <p>The Info tab has a feedback form. Only when you send it, the app stores a report in the app's own iCloud database (Apple's CloudKit), where I read it: the reason you picked, the note you wrote, the date, which app and version, the iOS version and the device model. It holds no name or email address unless you write one into the note. Write to me and I will delete a report you sent.</p>
+            <p>The Info tab has a feedback form. Only when you send it, the app stores a report in the app's own iCloud database (Apple's CloudKit), where I read it: the reason you picked, the note you wrote, the date, which app and version, the iOS version and the device model. It holds no name or email address unless you write one into the note. CloudKit also attaches an identifier of the sending iCloud account that is specific to this app; it doesn't show me your name or your Apple Account. Write to me and I will delete a report you sent.</p>
+            <p>On your device, the app keeps the last few reports you sent, so the same note isn't sent twice and you can send only a few a day. A report that can't be sent yet waits on the device until it can.</p>
+            <p><strong>Writing an email instead.</strong> When a report can't go through iCloud (for example when you aren't signed in to iCloud, or have reached the day's limit), the app offers to write an email instead. Sending that email is up to you. It goes through your email provider and shows me your email address, like any email you send me. I use it only to answer you and to fix what you report.</p>
+
+            <h2>Sharing a match</h2>
+            <p>When you share a match, the app makes a picture of the result on your device and hands it to the app you pick. If you save it instead, the app adds it to your Photos with add-only access: it can't see your other photos. The picture can show player names and scores, and it goes only where you send it. I don't receive it.</p>
             <h2>No ads, no tracking</h2>
             <p>Darts Checkout Pro contains no advertising and no advertising SDKs, and it never asks to track you across other companies' apps and websites.</p>
 
@@ -84,7 +89,7 @@
             <p>You buy the app once through the App Store, and you can leave a Buy Me a Coffee tip in the app. Apple processes the payment. The app only receives confirmation of a purchase. I never see your payment details.</p>
 
             <h2>Apple Watch</h2>
-            <p>The Apple Watch app contains no analytics, crash reporting or advertising SDKs, and it doesn't take part in the daily count or the update check. It keeps your game scores on the watch and reads your checkout customizations from the same iCloud key-value storage as the iPhone app.</p>
+            <p>The Apple Watch app contains no analytics, crash reporting or advertising software, and it doesn't take part in the daily count or the update check. It keeps your game scores on the watch, exchanges the live match or drill with your iPhone, and uses the same iCloud key-value storage as the iPhone app for your checkout customizations.</p>
 
             <h2>What I don't do</h2>
             <ul>
@@ -96,8 +101,17 @@
             <h2>Children</h2>
             <p>The app is not directed at children under 13, and I do not knowingly collect personal information from them. If you believe a child has provided personal information, write to me and I will help remove it.</p>
 
+            <h2>Why I use this data, and for how long</h2>
+            <p>Where the GDPR or the UK GDPR applies, I am the controller of the personal data described here. I use it on these grounds:</p>
+            <ul>
+                <li><strong>The daily count, the update check and feedback reports:</strong> my legitimate interest in keeping the app working, knowing roughly how many people use it, and fixing what you report. None of it is used to profile you or for marketing. Sending feedback is always your choice, and you can object at any time (see Your rights).</li>
+                <li><strong>Emails you send me</strong>, for example about a purchase or a complaint: to answer you, to deliver what you bought, and to meet my legal duties as a seller.</li>
+            </ul>
+            <p><strong>How long I keep it.</strong> The daily count holds only a number per day, with nothing about you. I delete a feedback report once I have dealt with it, and at the latest 24 months after it arrived. I delete emails 12 months after the matter is closed, except a complaint and my answer, which Hungarian consumer law requires me to keep for three years.</p>
+            <p><strong>Who else handles it.</strong> Cloudflare runs my server for me. Apple provides iCloud, and Google provides my email (Gmail). These companies may process data outside the European Economic Area and the United Kingdom, for example in the United States. Such transfers rely on the EU–US Data Privacy Framework (with its UK extension) or on the European Commission's standard contractual clauses. Write to me if you want to know more.</p>
+
             <h2>Your rights</h2>
-            <p>Depending on where you live, you may have the right to access, correct or delete personal data, and to object to or restrict how it is used. Because I don't collect your name or contact details, and nothing the app sends identifies you, most data can't be linked to you by me. Write to me and I will do what I can, including deleting feedback you sent and the Firebase data from version 6.0.</p>
+            <p>Depending on where you live, you may have the right to access, correct or delete your personal data, to restrict how it is used, to receive it in a portable form, and to object to its use based on my legitimate interest. The daily count and the update check can't identify anyone. Feedback and emails can contain details that identify you, so when you write to me about your rights, tell me roughly when you sent something and what it said, so I can find it. I will also delete the Firebase data from version 6.0 on request. You can also complain to a data protection authority: in Hungary the National Authority for Data Protection and Freedom of Information (NAIH, <a href="https://naih.hu">naih.hu</a>), the authority where you live in the European Economic Area, or in the United Kingdom the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
 
             <h2>Changes</h2>
             <p>If this policy changes, the new version will appear on this page with a new date at the top.</p>
@@ -113,6 +127,7 @@
             <ul>
                 <li><a href="./">All apps</a></li>
                 <li><a href="darts-checkout-free-privacy-policy.html">Darts Checkout privacy</a></li>
+                <li><a href="darts-checkout-android-privacy-policy.html">Darts Checkout for Android privacy</a></li>
                 <li><a href="darts-checkout-pro-privacy-policy.html">Darts Checkout Pro privacy</a></li>
                 <li><a href="number-sense-privacy-policy.html">Numbers by Ear privacy</a></li>
             </ul>
