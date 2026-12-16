@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Darts Checkout for Android privacy policy</title>
-    <meta name="description" content="How Darts Checkout for Android handles your data: what stays on your phone, Android backup, the anonymous daily count and update check, feedback, Google Play purchases, and why there are no ads or analytics.">
+    <meta name="description" content="How Darts Checkout for Android handles your data: what stays on your phone, Android backup, the anonymous daily count and update check, feedback, Google Play purchases, how data is protected, and why there are no ads or tracking.">
     <link rel="canonical" href="https://vinklairapps.com/darts-checkout-android-privacy-policy.html">
     <meta name="theme-color" content="#0a0d21" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f5f6fb" media="(prefers-color-scheme: light)">
@@ -40,7 +40,7 @@
                 <p><strong>In short</strong></p>
                 <ul>
                     <li>Your matches, scores and settings stay on your phone. Android's own backup to your Google account can include them. I can't see that backup.</li>
-                    <li>There are no ads, no tracking, no analytics and no accounts.</li>
+                    <li>There are no ads, no tracking, no analytics of my own and no accounts. Google Play's billing software, which purchases need, sends Google technical information about the purchase screens.</li>
                     <li>Once a day the app tells my server it was opened, with no identifier, so I know how many phones use it. It also asks whether a newer version is out.</li>
                     <li>Feedback you choose to send from the app reaches my server. It holds what you write, the reason you pick, and the app version, Android version and phone model shown on the form.</li>
                     <li>Purchases go through Google Play. I never see your payment details, and I never sell your data.</li>
@@ -51,13 +51,13 @@
             <p>Darts Checkout for Android (the app "Darts Checkout Scorer" on Google Play, "the app") is made by Vinklair Apps, an independent developer ("I", "me"). For any privacy question, write to <a href="mailto:vinklair.apps@gmail.com">vinklair.apps@gmail.com</a>. The iPhone app has <a href="darts-checkout-free-privacy-policy.html">its own privacy policy</a>.</p>
 
             <h2>Data that stays on your phone</h2>
-            <p>The app stores these on your phone. None of it is sent to me or to anyone else:</p>
+            <p>The app stores these on your phone. None of it is sent to me. Android's own backup (below) can copy most of it to your Google account:</p>
             <ul>
                 <li><strong>Scorer matches:</strong> the player names you type, the darts you enter, and the match settings.</li>
                 <li><strong>Game and training results:</strong> your best scores in the games and board drills, and your hit rate on each double.</li>
                 <li><strong>Checkout customizations:</strong> your own routes, hidden routes, route order and badges.</li>
                 <li><strong>Settings:</strong> appearance, layout, orientation and similar preferences.</li>
-                <li><strong>Counters:</strong> the day the app was last counted (see below), and how many days you used the app and how many good moments it saw, such as a match won or a drill finished, so it can ask for a rating at a good time.</li>
+                <li><strong>Counters:</strong> the day the app was last counted (see below), and how many days you used the app and how many good moments it saw, such as a match won or a drill finished, and how many checkouts you looked up, so it can ask for a rating at a good time.</li>
                 <li><strong>Feedback on its way:</strong> a few recent reports you sent, kept so the same report isn't sent twice in a day, and any report waiting to be sent (see Feedback you send).</li>
             </ul>
             <p>Uninstalling the app deletes this data from the phone.</p>
@@ -66,10 +66,10 @@
             <p>Android can back up app data to your Google account and restore it on a new phone. If backup is on for your phone, it can include your matches, results, customizations and settings. The counters and the feedback kept on the phone are left out of it. The backup belongs to your Google account and is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. I have no access to it. You can turn backup off, or delete it, in your phone's settings.</p>
 
             <h2>The daily count and the update check</h2>
-            <p>The app contains no third-party analytics, crash reporting or advertising software. It talks to my own small server at api.vinklairapps.com for two things, besides the feedback you choose to send:</p>
+            <p>The app contains no analytics, crash reporting or advertising software of its own or from third parties (Google Play's billing software is described under Purchases). It talks to my own small server at api.vinklairapps.com for two things, besides the feedback you choose to send:</p>
             <ul>
-                <li><strong>The daily count.</strong> The first time you open the app on a day (in UTC), it sends one request that says only "Darts Checkout for Android was opened". It carries no identifier, no cookie and nothing about you, your phone or how you use the app: not even the app version or your language. The server adds one to that day's number and keeps nothing else, so I see how many phones used the app each day, never which ones. On your phone the app remembers only the day of the last count.</li>
-                <li><strong>The update check.</strong> When you open the app, at most every few hours, it asks the server which version is the newest. The request carries nothing about you or your phone, and it counts nothing. The app compares the answer with its own version on your phone. If a newer version is out, the app tells you. If your version is too old to keep working properly, it asks you to update before you go on.</li>
+                <li><strong>The daily count.</strong> The first time you open the app on a day (in UTC), it sends one request (and tries again the next time you open the app if it didn't get through) that says only "Darts Checkout for Android was opened". It carries no identifier, no cookie and nothing about you, your phone or how you use the app: not even the app version or your language. The server adds one to that day's number and keeps nothing else, so I see how many phones used the app each day, never which ones. On your phone the app remembers only the day of the last count.</li>
+                <li><strong>The update check.</strong> When you start the app, and again when you come back to it a few hours later (sooner if a check didn't get through, and every minute while an update is required), it asks the server which version is the newest. The request carries nothing about you or your phone, and it counts nothing. The app compares the answer with its own version on your phone. If a newer version is out, the app tells you. If your version is too old to keep working properly, it asks you to update before you go on.</li>
             </ul>
             <p>Neither request includes your name, your email address, the player names you type or the darts you enter. The server runs on Cloudflare, which processes your IP address to deliver the request, as for any website you visit, and which I use as my processor. The server doesn't store your IP address or any request header, and its logs are turned off. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
@@ -95,6 +95,14 @@
 
             <h2>No ads, no tracking</h2>
             <p>The app shows no ads and contains no advertising software. It doesn't use your phone's advertising ID, and it doesn't track you across apps or websites.</p>
+
+            <h2>How your data is protected</h2>
+            <ul>
+                <li>Every request the app sends to my server uses an encrypted connection (HTTPS) to api.vinklairapps.com. The app never follows a redirect to another address.</li>
+                <li>The server keeps no IP address and no request header, and its logs are turned off. The daily count holds only numbers per day.</li>
+                <li>Feedback reports are stored in my server's database at Cloudflare. Only I can read them, through my own Cloudflare account or a private access key.</li>
+                <li>Payments are handled entirely by Google Play. Data on your phone is protected by Android, and Android's backup by your Google account.</li>
+            </ul>
 
             <h2>What I don't do</h2>
             <ul>
