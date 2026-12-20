@@ -34,7 +34,7 @@
     <main id="main" class="legal">
         <div class="wrap">
             <h1>Darts Checkout Pro privacy policy</h1>
-            <p class="updated">Last updated: December 16, 2026</p>
+            <p class="updated">Last updated: December 20, 2026</p>
 
             <div class="summary">
                 <p><strong>In short</strong></p>
@@ -42,7 +42,7 @@
                     <li>Your matches, scores and settings stay on your device.</li>
                     <li>Your custom checkout routes and badges sync through your own iCloud account. I can't see them.</li>
                     <li>Once a day the iPhone and iPad app tells my server it was opened, with no identifier, so I know how many devices use it. It also asks whether a newer version is out.</li>
-                    <li>Feedback you choose to send reaches me through iCloud, or by email if you choose. It holds what you write, the reason you pick, and the app version, iOS version and device model.</li>
+                    <li>Feedback you choose to send reaches me through iCloud, or by email if you choose. It holds what you write, the reason you pick, a random ID made for that report, and the app version, iOS version and device model. If I answer a report, the app finds my reply in iCloud by that ID.</li>
                     <li>There are no ads, no tracking and no third-party analytics. The Apple Watch app talks only to your iPhone and to Apple's iCloud, never to my server.</li>
                     <li>There are no accounts, and I never sell your data.</li>
                 </ul>
@@ -76,8 +76,10 @@
             <p>Version 6.0 of the iPhone and iPad app asked whether it may send usage statistics and crash reports through Google Firebase, and sent them only with your yes: Firebase Analytics recorded the screens and features used and any tip you left, with an app instance identifier, device details and approximate location from the IP address, and Firebase Crashlytics sent crash reports. Firebase Remote Config downloaded settings for the app whatever your answer. Version 6.1 removed Firebase completely, so updating stops all of it. What version 6.0 sent stays with Google, which processed it on my behalf, until it expires or I delete it. Write to me if you want it deleted sooner. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
             <h2>Feedback you send</h2>
-            <p>The Info tab has a feedback form. Only when you send it, the app stores a report in the app's own iCloud database (Apple's CloudKit), where I read it: the reason you picked, the note you wrote, the date, which app and version, the iOS version and the device model. It holds no name or email address unless you write one into the note. CloudKit also attaches an identifier of the sending iCloud account that is specific to this app; it doesn't show me your name or your Apple Account. Write to me and I will delete a report you sent.</p>
-            <p>On your device, the app keeps the last few reports you sent, so the same note isn't sent twice and you can send only a few a day. A report that can't be sent yet waits on the device until it can.</p>
+            <p>The Info tab has a feedback form. Only when you send it, the app stores a report in the app's own iCloud database (Apple's CloudKit), where I read it: the reason you picked, the note you wrote, the date, a random ID made for that report, which app and version, the iOS version and the device model. It holds no name or email address unless you write one into the note. CloudKit also attaches an identifier of the sending iCloud account that is specific to this app; it doesn't show me your name or your Apple Account. Write to me and I will delete a report you sent.</p>
+            <p>On your device, the app keeps the last few reports you sent, so the same note isn't sent twice and you can send only a few a day. A report that can't be sent yet waits on the device until it can. So that it can show you my replies, the app also keeps a short list of the reports you sent (up to 20): each report's ID, the reason, the date and the first line of your note, with my reply once there is one. It is never sent anywhere, and the app drops each entry 24 months after you sent it.</p>
+            <p><strong>Checking for replies.</strong> Once you have sent a report, the app asks iCloud for replies when you open the feedback form, and at most once a day when you open the app. The request carries only the IDs of your reports, it works without signing in to iCloud, and nothing else is sent. It never happens in the background, and the app doesn't send notifications about replies.</p>
+            <p><strong>My replies.</strong> When I answer a report, I store the reply in the same iCloud database, named after the report's ID. Only someone who knows that ID can read it: replies can't be listed or searched, and the ID leaves your device only inside your report and in the app's own check for replies. I delete a reply together with its report (see How long I keep it), and I never put personal data in a reply.</p>
             <p><strong>Writing an email instead.</strong> When a report can't go through iCloud (for example when you aren't signed in to iCloud, or have reached the day's limit), the app offers to write an email instead. Sending that email is up to you. It goes through your email provider and shows me your email address, like any email you send me. I use it only to answer you and to fix what you report.</p>
 
             <h2>Sharing a match</h2>
@@ -107,7 +109,7 @@
                 <li><strong>The daily count, the update check and feedback reports:</strong> my legitimate interest in keeping the app working, knowing roughly how many people use it, and fixing what you report. None of it is used to profile you or for marketing. Sending feedback is always your choice, and you can object at any time (see Your rights).</li>
                 <li><strong>Emails you send me</strong>, for example about a purchase or a complaint: to answer you, to deliver what you bought, and to meet my legal duties as a seller.</li>
             </ul>
-            <p><strong>How long I keep it.</strong> The daily count holds only a number per day, with nothing about you. I delete a feedback report once I have dealt with it, and at the latest 24 months after it arrived. I delete emails 12 months after the matter is closed, except a complaint and my answer, which Hungarian consumer law requires me to keep for three years.</p>
+            <p><strong>How long I keep it.</strong> The daily count holds only a number per day, with nothing about you. I delete a feedback report, and my reply to it, once I have dealt with it, and at the latest 24 months after the report arrived. The copy of a reply on your device stays there with its report for 24 months, or until you delete the app. I delete emails 12 months after the matter is closed, except a complaint and my answer, which Hungarian consumer law requires me to keep for three years.</p>
             <p><strong>Who else handles it.</strong> Cloudflare runs my server for me. Apple provides iCloud, and Google provides my email (Gmail). These companies may process data outside the European Economic Area and the United Kingdom, for example in the United States. Such transfers rely on the EU–US Data Privacy Framework (with its UK extension) or on the European Commission's standard contractual clauses. Write to me if you want to know more.</p>
 
             <h2>Your rights</h2>
